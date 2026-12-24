@@ -1,0 +1,7 @@
+# Static research documentation and support
+
+This repository is public research documentation in the KAHRELUM lineage, not an executable application or current commercial offer. The current nontruncated source tree has static HTML and Markdown but no root or nested application package/lock/requirements manifest. Application installation is therefore not applicable. Do not manufacture dependency or startup instructions.
+
+For local structural review, read the source files in an authorized disposable checkout without executing scripts, following external links or contacting data providers. The existing quality workflow uses Python 3.12 for repository syntax, HTML and Markdown-link checks; its Node lockfile branch is conditional and not applicable to this tree. The root index was independently parsed offline successfully; this establishes syntax only, not correctness of research, full accessibility, historical data provenance, forecast validity or commercial reuse rights.
+
+Use the methodology and canonical references in README. Preserve source attribution, fact/inference distinctions, and revision evidence; public accessibility is not commercial redistribution permission. Report security issues privately via SECURITY.md with sanitized minimal evidence. Pages is live and repository source material is public: no changes or republishing until applicable rights and deployment containment are verified and the exact publication is approved.
